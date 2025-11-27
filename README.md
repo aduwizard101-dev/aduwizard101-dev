@@ -1,16 +1,15 @@
 ## Hi there 👋
 
-<!--
-**aduwizard101-dev/aduwizard101-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+GIS & Land-Use Analysis Skills
 
-Here are some ideas to get you started:
+SmartGov / Permitting Systems: Reviewing, tracking, and processing land-use and building applications with accuracy, compliance, and workflow optimization.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+ArcGIS (Desktop & Online): Layer analysis, zoning interpretation, parcel research, and geospatial data validation.
+
+Critical Areas Evaluation: Streams, wetlands, shorelines, steep slopes, landslide hazards, flood zones, and geological constraints.
+
+Aerial & Historical Imagery Review: Identifying unmapped or mis-mapped site conditions—seasonal streams, ravines, altered drainage, vegetation shifts, or encroachments.
+
+Topography & Contours: Interpreting slope profiles, elevation changes, and terrain indicators of potential critical areas.
+
+Environmental Due Diligence: Cross-comparing regulatory maps with on-the-ground features to flag permitting risks early.
